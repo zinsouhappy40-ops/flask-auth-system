@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="dashboard-container">
+        {% if utilisateurs %}
+            <h1 class="dashboard-title">Utilisateurs</h1>
+            <div class="users-grid">
+                {% for utilisateur in utilisateurs %}
+                    <div class="user-card">
+                        <p class="user-username">{{ utilisateur['username'] }}</p>
+                        <p class="user-email">{{ utilisateur['email'] }}</p>
+                    </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div class="no-users">
+                <p>Aucun utilisateur trouvé.</p>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+
+{% block content %}
+    <form class="form" action="{{url_for('login')}}" method="POST">
+        <div class="login-card">
+        <h1 class="login"><i data-lucide="log-in"></i> Login</h1>
+        <div>
+            <label for="username"><i data-lucide="user"></i> Username</label><br>
+            <input type="text" id="username" name="username" placeholder="Username" required><br><br>
+        </div>
+        <div>
+            <label for="password"><i data-lucide="lock"></i> Password</label><br>
+            <input type="password" id="password" name="password" placeholder="Password" required><br><br>
+        </div>
+        <button class="submit" type="submit"><i data-lucide="log-in"></i> Login</button>
+        <p id="p1"><a href="#"><i data-lucide="key"></i> Forgot password?</a></p>
+        <p class="nocount">Don't have an account? <span><a href="/register">
+            <i data-lucide="user-plus"></i> Register
+        </a></span></p>
+        </div>
+    </form>
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+    {% if nom_utilisateur %}
+    <h1 class="traith1">Bonjour {{nom_utilisateur}}, vous êtes connecté.</h1>
+    {% else %}
+    <h1 class="traith1">Un problème est survenu</h1>
+    {% endif %}
+{% endblock %}1

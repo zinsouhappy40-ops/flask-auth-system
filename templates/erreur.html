@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="form-section">
+
+    <form class="form" action="{{ url_for('login') }}" method="POST">
+
+        <div class="error-card">
+
+            <p class="mini-title">
+                SECURE ACCESS
+            </p>
+
+            <h1 class="login">
+                <i data-lucide="lock"></i> LOGIN
+            </h1>
+
+            <div class="input-group">
+
+                <label for="username">
+                    <i data-lucide="user"></i> Username
+                </label>
+
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    placeholder="Enter your username"
+                    required
+                >
+
+            </div>
+
+            <div class="input-group">
+
+                <label for="password">
+                    <i data-lucide="lock"></i> Password
+                </label>
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+            </div>
+
+            <p class="error-message">
+                Authentication failed. Access denied.
+            </p>
+
+            <button class="submit" type="submit">
+                <i data-lucide="lock"></i> ACCESS
+            </button>
+
+            <p id="p1">
+                <a href="#">
+                    <i data-lucide="key"></i> Forgot password?
+                </a>
+            </p>
+
+            <p class="nocount">
+
+                Don't have an account?
+
+                <span>
+                    <a href="{{ url_for('register') }}">
+                        Register
+                    </a>
+                </span>
+
+            </p>
+
+        </div>
+
+    </form>
+
+</section>
+
+{% endblock %}
